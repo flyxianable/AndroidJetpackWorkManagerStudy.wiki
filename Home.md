@@ -13,5 +13,8 @@ https://developer.android.com/topic/libraries/architecture/workmanager?hl=zh-cn
 
 长时间运行：运行时间可能较长（有可能超过 10 分钟）的任务。
 
+
 可延期执行：延期开始并且可以定期运行的预定任务。
+
+![workManager说明](https://github.com/flyxianable/AndroidJetpackWorkManagerStudy/blob/main/workmanager_main.svg)
 
