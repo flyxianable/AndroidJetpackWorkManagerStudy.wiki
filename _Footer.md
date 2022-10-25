@@ -1,6 +1,7 @@
-依赖和版本
+# 依赖和版本
 
-一、java
+## 一、java
+
 dependencies {
     def work_version = "2.7.1"
 
@@ -16,7 +17,7 @@ dependencies {
     // optional - GCMNetworkManager support
     implementation "androidx.work:work-gcm:$work_version"
 
-2、kotlin
+## 2、kotlin
 
 dependencies {
     val work_version = "2.7.1"
@@ -47,6 +48,6 @@ dependencies {
     implementation "androidx.work:work-multiprocess:$work_version"
 }
 
-3、最新版本
+## 3、最新版本
 
 https://developer.android.com/jetpack/androidx/releases/work?hl=zh-cn
